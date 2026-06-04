@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapai Homachka</title>
+    <style>
+        .homak{
+            display: flex;
+            align-items: center;
+            flex-direction: column
+        }
+        .homa{
+            width: 100px;
+            height: 100px;
+            transition: all 0.3ms;
+        }
+              .homa:active{
+            width: 200px;
+            height: 100px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="homak">
+        <h1>тапай хомячка👿👿👹</h1>
+        <img class="homa" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiq3iRL2yVIScFWRHY4ZVCf_znyDp5yPY8Lw&s" alt="">
+        <h1 class="num"> 0</h1>
+        <h1>с уважением тимур</h1>
+
+    </div>
+    <script>
+        let homa = document.querySelector(".homa")
+        let num = 0
+        let numb = document.querySelector(".num")
+        homa.onclick = function(){
+            num +=1
+            numb.innerHTML = num
+        }
+    </script>
+</body>
+</html>
